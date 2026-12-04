@@ -1,0 +1,100 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Karita E. Ojala": {
+      "orcid": "0000-0001-9138-9733",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Athina Tzovara": {},
+    "Benedikt A. Poser": {
+      "orcid": "0000-0001-8190-4367"
+    },
+    "Antoine Lutti": {
+      "orcid": "0000-0003-3281-5477"
+    },
+    "Dominik R. Bach": {
+      "orcid": "0000-0003-3717-2036",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.3872054",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2022.119579",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001099",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001099",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "PsPM-PCF2: PSR, SCR, ECG, respiration and startle-eyeblink EMG measurements in a delay fear conditioning task with 4 CS and different reinforcement rates",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "717 MB (21 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains continuous 1000 Hz startle-eyeblink EMG, ECG, skin conductance (SCR), respiration, and acoustic startle output recorded from 19 healthy participants during a delay fear conditioning task. The task used four conditioned stimuli with different reinforcement rates, and the recordings total about 13.8 hours. It is a signal-identical BIDS conversion of the original Zenodo release and supports psychophysiological modelling of aversive prediction errors in Pavlovian threat conditioning.",
+  "methods_description": "EMG and ECG were digitized post-amplification on a ±10 V DATAQ A/D card at 1000 Hz and scaled by 1e-3 to millivolt-range electrode voltage for BDF storage. SCR is stored in microsiemens, and respiration and sound card output in A/D volts. Participants performed a delay fear conditioning task with four conditioned stimuli and different reinforcement rates.",
+  "keywords": [
+    {
+      "term": "fear conditioning"
+    },
+    {
+      "term": "skin conductance"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "startle reflex"
+    },
+    {
+      "term": "psychophysiology"
+    },
+    {
+      "term": "PsPM"
+    }
+  ],
+  "source_hash": "ed93749583955d2a21d4a0feba7b949bb30944594a734c140ec5d810dca98a20"
+}
