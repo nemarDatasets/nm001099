@@ -15,11 +15,11 @@ Approved by Kantonale Ethikkommission Zürich (2016-00097); written informed con
 ## Reference
 
 - Ojala KE, Tzovara A, Poser BA, Lutti A, Bach DR (2022). NeuroImage 263:119579. https://doi.org/10.1016/j.neuroimage.2022.119579
-- Zenodo: https://doi.org/10.5281/zenodo.3872054
+- Zenodo: https://doi.org/10.5281/zenodo.7313441
 
 ## Citation and contact
 
-Karita E. Ojala, Athina Tzovara, Benedikt A. Poser, Antoine Lutti, Dominik R. Bach. "PsPM-PCF2: PSR, SCR, ECG, respiration and startle-eyeblink EMG measurements in a delay fear conditioning task with 4 CS and different reinforcement rates". https://zenodo.org/records/3872054. This deposit is a signal-identical BIDS conversion of that release.
+Karita E. Ojala, Athina Tzovara, Benedikt A. Poser, Antoine Lutti, Dominik R. Bach. "PsPM-PCF2: PSR, SCR, ECG, respiration and startle-eyeblink EMG measurements in a delay fear conditioning task with 4 CS and different reinforcement rates". https://zenodo.org/records/7313441. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Licence and ethics status (2026-12-04)
 
@@ -29,3 +29,7 @@ Karita E. Ojala, Athina Tzovara, Benedikt A. Poser, Antoine Lutti, Dominik R. Ba
 ## At a glance
 
 - 19 participant(s); task(s): fearconditioning.
+
+## Exact source version
+
+Converted from Zenodo record 7313441, version 1.0.1 (DOI 10.5281/zenodo.7313441, https://zenodo.org/records/7313441). The all-versions (concept) DOI 10.5281/zenodo.3872054 is listed here only as a pointer to the other releases; the data in this deposit come from version 1.0.1.
