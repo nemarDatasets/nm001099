@@ -7,29 +7,8 @@
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Karita E. Ojala": {
-      "orcid": "0000-0001-9138-9733",
-      "affiliations": [
-        {
-          "name": "University of Zurich, Zurich, Switzerland"
-        }
-      ]
-    },
-    "Athina Tzovara": {},
-    "Benedikt A. Poser": {
-      "orcid": "0000-0001-8190-4367"
-    },
-    "Antoine Lutti": {
-      "orcid": "0000-0003-3281-5477"
-    },
-    "Dominik R. Bach": {
-      "orcid": "0000-0003-3717-2036",
-      "affiliations": [
-        {
-          "name": "University of Zurich, Zurich, Switzerland"
-        }
-      ]
-    }
+    "Karita E. Ojala": {},
+    "Dominik R Bach": {}
   },
   "keywords": [
     {

@@ -1,3 +1,8 @@
+1.0.3 2026-12-05
+  - pinned the exact upstream Zenodo version 1.0.1 (10.5281/zenodo.7313441) in SourceDatasets, ReferencesAndLinks and README.
+  - set Authors to the 2 creators of the upstream dataset record.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-05
   - pinned the exact upstream Zenodo version 1.0.1 (10.5281/zenodo.7313441) in SourceDatasets, ReferencesAndLinks and README.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

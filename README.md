@@ -33,3 +33,9 @@ Karita E. Ojala, Athina Tzovara, Benedikt A. Poser, Antoine Lutti, Dominik R. Ba
 ## Exact source version
 
 Converted from Zenodo record 7313441, version 1.0.1 (DOI 10.5281/zenodo.7313441, https://zenodo.org/records/7313441). The all-versions (concept) DOI 10.5281/zenodo.3872054 is listed here only as a pointer to the other releases; the data in this deposit come from version 1.0.1.
+
+## Credits
+
+Source creators (from the upstream record 10.5281/zenodo.7313441): Karita E. Ojala; Dominik R Bach. The BIDS conversion was produced by the NEMAR digestion pipeline (see GeneratedBy in dataset_description.json and the code/ folder); no individual conversion contributors are listed.
+
+The previous Authors list (Karita E. Ojala; Athina Tzovara; Benedikt A. Poser; Antoine Lutti; Dominik R. Bach) is the Authors list of the previous revision of this deposit, kept here for reference; the upstream dataset record itself credits only the creators above. The related publication is cited separately in ReferencesAndLinks.

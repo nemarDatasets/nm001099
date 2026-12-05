@@ -4,10 +4,7 @@
   "DatasetType": "raw",
   "Authors": [
     "Karita E. Ojala",
-    "Athina Tzovara",
-    "Benedikt A. Poser",
-    "Antoine Lutti",
-    "Dominik R. Bach"
+    "Dominik R Bach"
   ],
   "GeneratedBy": [
     {
@@ -17,13 +14,14 @@
     }
   ],
   "License": "CC-BY-4.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Participants reported that they had no history of neurological and psychiatric illnesses and gave written informed consent. The study protocol, including the form of written consent, was in accordance with the Declaration of Helsinki and approved by the governmental research ethics committee (Kantonale Ethikkommission Zürich, 2016-00097)."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/7313441",
     "https://doi.org/10.1016/j.neuroimage.2022.119579",
+    "https://doi.org/10.5281/zenodo.7313441",
     "https://doi.org/10.5281/zenodo.3872054"
   ],
   "SourceDatasets": [
