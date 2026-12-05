@@ -2,30 +2,44 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PsPM-PCF2: PSR, SCR, ECG, respiration and startle-eyeblink EMG measurements in a delay fear conditioning task with 4 CS and different reinforcement rates",
-  "description": "This dataset contains continuous 1000 Hz startle-eyeblink EMG, ECG, skin conductance response (SCR), respiration, and acoustic startle output recorded from 19 healthy participants during a delay fear conditioning task. The task used four conditioned stimuli with different reinforcement rates, and the recordings total about 13.8 hours. It is a BIDS conversion of the original Zenodo release and supports psychophysiological modelling of threat conditioning.",
-  "methods_description": "EMG and ECG were digitized post-amplification on a +-10 V DATAQ A/D card and scaled by 1e-3 to millivolt-range electrode voltage. SCR was recorded in microsiemens, and respiration and sound card output in A/D volts. Participants performed a delay fear conditioning task with four conditioned stimuli at different reinforcement rates.",
+  "description": "This dataset contains continuous 1000 Hz startle-eyeblink EMG, ECG, skin conductance (SCR), respiration, and acoustic startle output recorded from 19 healthy participants during a delay fear conditioning task. The task used four conditioned stimuli with different reinforcement rates, and the recordings total about 13.8 hours. It is a BIDS conversion of a Zenodo release, intended for psychophysiological modelling of threat conditioning and prediction errors.",
+  "methods_description": "EMG and ECG were digitized post-amplification on a +-10 V DATAQ A/D card at 1000 Hz and scaled by 1e-3 to millivolt-range electrode voltage. SCR is in microsiemens, and respiration and sound card output are in A/D volts. Participants performed a delay fear conditioning task with four conditioned stimuli and different reinforcement rates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Karita E. Ojala": {},
-    "Dominik R Bach": {}
+    "Karita E. Ojala": {
+      "orcid": "0000-0001-9138-9733",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    },
+    "Dominik R Bach": {
+      "orcid": "0000-0003-3717-2036",
+      "affiliations": [
+        {
+          "name": "University of Zurich, Zurich, Switzerland"
+        }
+      ]
+    }
   },
   "keywords": [
     {
       "term": "fear conditioning"
     },
     {
-      "term": "skin conductance response"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+      "term": "skin conductance"
     },
     {
       "term": "Electrocardiography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
       "term": "startle reflex"
@@ -34,7 +48,7 @@
       "term": "respiration"
     },
     {
-      "term": "psychophysiology"
+      "term": "prediction error"
     }
   ],
   "related_identifiers": [
@@ -46,7 +60,7 @@
     {
       "identifier": "10.1016/j.neuroimage.2022.119579",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001099",
@@ -80,5 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5915b719d14fc4e09a9f16af4e1ef9f4fcbabe9a060371ef4b9e49c5e683d982"
+  "source_hash": "c585d6476014e379f20c8b6fd9ee0a6b7c99ea8a47632848fcc7b9c574128062"
 }
